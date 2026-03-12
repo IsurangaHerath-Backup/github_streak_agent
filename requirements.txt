@@ -1,0 +1,11 @@
+# GitHub Streak Agent - Python Dependencies
+# No external dependencies required!
+# Python standard library only
+
+# The agent uses only Python standard library modules:
+# - os, sys, subprocess, time, json, signal, threading
+# - datetime, pathlib
+# - logging (RotatingFileHandler)
+
+# Optional: For enhanced functionality, you can install:
+# requests>=2.31.0  # For HTTP-based GitHub API (not required for basic git operations)
